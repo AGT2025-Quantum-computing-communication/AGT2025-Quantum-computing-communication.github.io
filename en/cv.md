@@ -5,7 +5,7 @@
 **Researcher in Quantum Communication and Quantum Computing**
 
 Dschang, Cameroon  
-Email: YOUR_EMAIL@example.com  
+Email: alain.tene@aims-cameroon.org 
 WhatsApp: +237 673 817 624  
 
 [Google Scholar](https://scholar.google.com/citations?user=fs5BEqIAAAAJ&hl=en&oi=ao) | [ORCID](https://orcid.org/0000-0002-6440-2813) | [GitHub](https://github.com/AGT2025-Quantum-computing-communication)
