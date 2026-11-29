@@ -1,10 +1,4 @@
----
-layout: page
-title: Research Experience
-lang: en
-permalink: /en/research-experience/
-description: Research background, academic appointments, scientific projects, and research interests of Alain Giresse TENE.
----
+
 
 # Research Experience
 
