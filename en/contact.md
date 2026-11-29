@@ -1,11 +1,4 @@
 
----
-layout: page
-title: Contact
-lang: en
-permalink: /en/contact/
-description: Get in touch for academic collaboration, research opportunities, and scientific discussions.
----
 
 # Get in Touch
 
