@@ -1,9 +1,5 @@
 
----
-layout: default
-title: Publications
-permalink: /publications/
----
+
 <!-- The following will generate a list of all your posts with clickable titles and dates -->
 <h1>Publications list</h1>
 
