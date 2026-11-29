@@ -19,6 +19,7 @@ Please feel free to contact me regarding research collaborations, academic oppor
 
 - **Email:** [My email address](mailto:alain.tene@aims-cameroon.org)
 - **Location:** Dschang, Cameroon
+- **WhatsApp:** [+237 673 817 624](https://wa.me/237673817624)
 
 ## Academic Profiles
 
